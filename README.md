@@ -1,5 +1,11 @@
 # Low Tide Curling Club
 
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/wzm0913/low-tide-curling-club/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/wzm0913/low-tide-curling-club/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+
+Built for make.fun's [Make the best curling game](https://make.fun/bounty/best-curling-game-20261228-2125) bounty.
+
 A complete curling game in the browser: a harbour rink, two teams (Coral
 orange vs Kelp teal), a full match against an AI skip, and a practice ice.
 Static files only — no build step, no network requests, no assets. Every
